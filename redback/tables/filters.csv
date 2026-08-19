@@ -259,3 +259,12 @@ wise::W3,2.59498e+13,115608.00000,black,4.75685e-07,wise::W3,WISE/W3,1.23579e+13
 wise::W4,1.35819e+13,220883.00000,black,9.23729e-08,wise::W4,WISE/W4,2.52208e+12
 vt::r,3.78494e+14,7926.14906,black,4.87330e-06,vt::r,VT/r,1.30241e+14
 vt::b,5.60154e+14,5355.67349,black,9.38844e-06,vt::b,VT/b,2.46088e+14
+ztf::g,6.27156e+14,4783.50212,black,5.78526e-06,ztf::g,ZTF/g,1.56839e+14
+ztf::g_fil,6.26256e+14,4790.37178,black,5.67329e-06,ztf::g_fil,ZTF/g_fil,1.53887e+14
+ztf::r,4.67501e+14,6417.10486,black,3.79606e-06,ztf::r,ZTF/r,1.03271e+14
+ztf::r_fil,4.67205e+14,6421.16705,black,3.69099e-06,ztf::r_fil,ZTF/r_fil,1.00477e+14
+ztf::i,3.81320e+14,7867.40949,black,2.34005e-06,ztf::i,ZTF/i,6.39927e+13
+ztf::i_fil,3.77076e+14,7955.96400,black,2.46673e-06,ztf::i_fil,ZTF/i_fil,6.73928e+13
+atlas::cyan,5.67352e+14,5287.72310,black,8.71308e-06,atlas::cyan,ATLAS/cyan,2.30096e+14
+atlas::orange,4.44434e+14,6750.15196,black,5.84097e-06,atlas::orange,ATLAS/orange,1.55915e+14
+generic::bolometric,4.61538e+14,6500.00000,black,2.54170e-05,generic::bolometric,GENERIC/bolometric,4.97041e+14

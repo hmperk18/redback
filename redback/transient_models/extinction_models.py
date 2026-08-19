@@ -102,10 +102,12 @@ def _perform_extinction(flux_density, angstroms, av_host, rv_host, av_mw=0.0, rv
     # Available extinction laws
     extinction_laws = {
         'fitzpatrick99': extinction.fitzpatrick99,
+        'fitzpatrick99_gray': extinction.fitzpatrick99_gray,
         'fm07': extinction.fm07,
         'calzetti00': extinction.calzetti00,
         'odonnell94': extinction.odonnell94,
-        'ccm89': extinction.ccm89
+        'ccm89': extinction.ccm89,
+        'ccm89_gray': extinction.ccm89_gray
     }
 
     # Validate extinction laws
@@ -128,8 +130,14 @@ def _perform_extinction(flux_density, angstroms, av_host, rv_host, av_mw=0.0, rv
 
         # Calculate extinction - handle different function signatures
         try:
-            if host_law in ['fitzpatrick99', 'fm07', 'odonnell94', 'ccm89']:
-                mag_extinction_host = host_extinction_func(angstroms_rest, av_host, rv_host)
+            if host_law in ['fitzpatrick99', 'fm07', 'odonnell94', 'ccm89', 'fitzpatrick99_gray', 'ccm89_gray']:
+
+                if 'gray' in host_law:
+                    a_gray = kwargs.get('a_gray', 0.0)
+                    mag_extinction_host = host_extinction_func(angstroms_rest, av_host, rv_host, a_gray=a_gray)
+                else:
+                    mag_extinction_host = host_extinction_func(angstroms_rest, av_host, rv_host)
+
             elif host_law == 'calzetti00':
                 # Calzetti law doesn't use R_V parameter
                 mag_extinction_host = host_extinction_func(angstroms_rest, av_host)
